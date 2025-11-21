@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1316","searchProductWithPartial","Automation test store","2025-11-20","passed","2025-11-20","tests.SearchTest","regression","tests.SearchTest","searchProductWithPartial"
+"","1311","searchWithNoMatch","Automation test store","2025-11-20","passed","2025-11-20","tests.SearchTest","regression","tests.SearchTest","searchWithNoMatch"
+"","10460","verifyOrderPlacedSuccessfully","Default suite","2025-11-20","broken","2025-11-20","tests.CheckoutTest","Default test","tests.CheckoutTest","verifyOrderPlacedSuccessfully"
+"","6056","verifyAddProductToCart","Automation test store","2025-11-20","passed","2025-11-20","tests.CartTest","regression","tests.CartTest","verifyAddProductToCart"
+"","5295","verifyLoginWithValid","Automation test store","2025-11-20","passed","2025-11-20","tests.LoginTest","regression","tests.LoginTest","verifyLoginWithValid"
+"","2829","verifyLoginWithInvalidCredential","Automation test store","2025-11-20","failed","2025-11-20","tests.LoginTest","regression","tests.LoginTest","verifyLoginWithInvalidCredential"
+"","2224","searchProduct","Automation test store","2025-11-20","passed","2025-11-20","tests.SearchTest","regression","tests.SearchTest","searchProduct"

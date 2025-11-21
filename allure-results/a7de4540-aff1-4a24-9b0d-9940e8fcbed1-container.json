@@ -1,0 +1,1 @@
+{"uuid":"a7de4540-aff1-4a24-9b0d-9940e8fcbed1","name":"tests.SearchTest.objInit","children":["caff13e4-39bc-40ae-ba10-6f5a2a6f786c"],"description":"","befores":[{"name":"objInit","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1763617120623,"stop":1763617120624}],"afters":[],"start":1763617120623,"stop":1763617120624}
